@@ -1,0 +1,58 @@
+.Todo-container{
+   width: 90%;
+    height: max-content;
+    margin: 20px auto;
+    padding: 20px;
+    background: var(--main_white);
+    /* background-color: aqua; */
+
+}
+.h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--primary_color_100);
+    }
+    .todosCategory{
+       display: flex;
+      gap: 20px;
+    }
+    .todo{
+       width: 30%;
+        padding: 15px;
+        border: 1px solid var(--main_gray);
+        border-radius: 0.3rem;
+        box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 150px;
+    }
+
+    
+        h3 {
+          color: var(--main_black);
+          margin-bottom: 10px;
+        }
+
+        p {
+          flex-grow: 1;
+          color: var(--main_black);
+          margin-bottom: 10px;
+          overflow: hidden;
+          text-overflow: ellipsis;
+         
+        }
+
+        .btn {
+            padding: 3px 7px;
+            border: none;
+            border-radius: 0.3rem;
+            cursor: pointer;
+            color: var(--main_white);
+            background-color: var(--primary_color_100);
+            transition: all 350ms ease-in-out;
+
+            &:hover {
+              background: var(--primary_color_200);
+            }
+          }
